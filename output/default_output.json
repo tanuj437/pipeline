@@ -1,0 +1,507 @@
+{
+  "candidate_count": 4,
+  "results": [
+    {
+      "ok": true,
+      "profile": {
+        "candidate_id": "b25ab731-e32b-45c3-8216-75d0b5cedfa0",
+        "full_name": "Ananya Sharma",
+        "emails": [
+          "ananya.sharma@gmail.com"
+        ],
+        "phones": [
+          "+919876543210"
+        ],
+        "location": {
+          "city": null,
+          "region": null,
+          "country": null
+        },
+        "links": {
+          "linkedin": "https://linkedin.com/in/ananyasharma-ds",
+          "github": "https://github.com/ananyasharma",
+          "portfolio": null,
+          "other": []
+        },
+        "headline": "Senior Data Analyst",
+        "years_experience": null,
+        "skills": [
+          {
+            "name": "AWS",
+            "confidence": 0.425,
+            "sources": [
+              "resume:ananya_sharma.pdf"
+            ]
+          },
+          {
+            "name": "Machine Learning",
+            "confidence": 0.425,
+            "sources": [
+              "resume:ananya_sharma.pdf"
+            ]
+          },
+          {
+            "name": "NumPy",
+            "confidence": 0.425,
+            "sources": [
+              "resume:ananya_sharma.pdf"
+            ]
+          },
+          {
+            "name": "Pandas",
+            "confidence": 0.425,
+            "sources": [
+              "resume:ananya_sharma.pdf"
+            ]
+          },
+          {
+            "name": "Python",
+            "confidence": 0.425,
+            "sources": [
+              "resume:ananya_sharma.pdf"
+            ]
+          },
+          {
+            "name": "SQL",
+            "confidence": 0.425,
+            "sources": [
+              "resume:ananya_sharma.pdf"
+            ]
+          },
+          {
+            "name": "Tableau",
+            "confidence": 0.425,
+            "sources": [
+              "resume:ananya_sharma.pdf"
+            ]
+          },
+          {
+            "name": "TensorFlow",
+            "confidence": 0.425,
+            "sources": [
+              "resume:ananya_sharma.pdf"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "DataNova Systems Pvt Ltd",
+            "title": "Senior Data Analyst",
+            "start": "2022-01",
+            "end": "present",
+            "summary": "Jan 2022 - Present Led churn-prediction modeling for 2M-user subscription platform. Brightline Analytics Data Analyst Jun 2019 - Dec 2021 Built executive dashboards and automated weekly reporting pipelines."
+          }
+        ],
+        "education": [
+          {
+            "institution": "IIT Bombay",
+            "degree": "B.Tech, Computer Science",
+            "field": null,
+            "end_year": 2019
+          }
+        ],
+        "overall_confidence": 0.614,
+        "provenance": [
+          {
+            "field": "full_name",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "full_name",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "full_name",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "heuristic_name"
+          },
+          {
+            "field": "headline",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "headline",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "heuristic_header"
+          },
+          {
+            "field": "links.linkedin",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "regex"
+          },
+          {
+            "field": "links.github",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "regex"
+          },
+          {
+            "field": "emails",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "emails",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "emails",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "regex"
+          },
+          {
+            "field": "phones",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "phones",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "phones",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "regex"
+          },
+          {
+            "field": "skills.AWS",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "merged"
+          },
+          {
+            "field": "skills.Machine Learning",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "merged"
+          },
+          {
+            "field": "skills.NumPy",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "merged"
+          },
+          {
+            "field": "skills.Pandas",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "merged"
+          },
+          {
+            "field": "skills.Python",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "merged"
+          },
+          {
+            "field": "skills.SQL",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "merged"
+          },
+          {
+            "field": "skills.Tableau",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "merged"
+          },
+          {
+            "field": "skills.TensorFlow",
+            "source": "resume:ananya_sharma.pdf",
+            "method": "merged"
+          }
+        ]
+      },
+      "validation_errors": []
+    },
+    {
+      "ok": true,
+      "profile": {
+        "candidate_id": "881ffbe7-eddb-4a31-91a0-a8e688b8dc9a",
+        "full_name": "Rohit Verma",
+        "emails": [
+          "rohit.verma@outlook.com"
+        ],
+        "phones": [
+          "+14155550192"
+        ],
+        "location": {
+          "city": null,
+          "region": null,
+          "country": null
+        },
+        "links": {
+          "linkedin": "https://linkedin.com/in/rohitverma-ml",
+          "github": null,
+          "portfolio": null,
+          "other": []
+        },
+        "headline": "ML Engineer",
+        "years_experience": null,
+        "skills": [
+          {
+            "name": "Deep Learning",
+            "confidence": 0.425,
+            "sources": [
+              "resume:rohit_verma.docx"
+            ]
+          },
+          {
+            "name": "Docker",
+            "confidence": 0.425,
+            "sources": [
+              "resume:rohit_verma.docx"
+            ]
+          },
+          {
+            "name": "FastAPI",
+            "confidence": 0.425,
+            "sources": [
+              "resume:rohit_verma.docx"
+            ]
+          },
+          {
+            "name": "Git",
+            "confidence": 0.425,
+            "sources": [
+              "resume:rohit_verma.docx"
+            ]
+          },
+          {
+            "name": "Kubernetes",
+            "confidence": 0.425,
+            "sources": [
+              "resume:rohit_verma.docx"
+            ]
+          },
+          {
+            "name": "Natural Language Processing",
+            "confidence": 0.425,
+            "sources": [
+              "resume:rohit_verma.docx"
+            ]
+          },
+          {
+            "name": "PyTorch",
+            "confidence": 0.425,
+            "sources": [
+              "resume:rohit_verma.docx"
+            ]
+          },
+          {
+            "name": "Python",
+            "confidence": 0.425,
+            "sources": [
+              "resume:rohit_verma.docx"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Quantum Robotics Inc",
+            "title": "ML Engineer",
+            "start": "2021-03",
+            "end": "present",
+            "summary": "Mar 2021 - present Designed perception models for warehouse robots; cut latency 40%."
+          },
+          {
+            "company": "NovaMind AI",
+            "title": "Research Intern",
+            "start": "2020-06",
+            "end": "2021-02",
+            "summary": "Jun 2020 - Feb 2021 Implemented and benchmarked transformer variants for text classification."
+          }
+        ],
+        "education": [
+          {
+            "institution": "Stanford University",
+            "degree": "M.S., Computer Science",
+            "field": null,
+            "end_year": 2021
+          }
+        ],
+        "overall_confidence": 0.587,
+        "provenance": [
+          {
+            "field": "full_name",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "full_name",
+            "source": "resume:rohit_verma.docx",
+            "method": "heuristic_name"
+          },
+          {
+            "field": "headline",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "links.linkedin",
+            "source": "resume:rohit_verma.docx",
+            "method": "regex"
+          },
+          {
+            "field": "emails",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "emails",
+            "source": "resume:rohit_verma.docx",
+            "method": "regex"
+          },
+          {
+            "field": "phones",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "phones",
+            "source": "resume:rohit_verma.docx",
+            "method": "regex"
+          },
+          {
+            "field": "skills.Deep Learning",
+            "source": "resume:rohit_verma.docx",
+            "method": "merged"
+          },
+          {
+            "field": "skills.Docker",
+            "source": "resume:rohit_verma.docx",
+            "method": "merged"
+          },
+          {
+            "field": "skills.FastAPI",
+            "source": "resume:rohit_verma.docx",
+            "method": "merged"
+          },
+          {
+            "field": "skills.Git",
+            "source": "resume:rohit_verma.docx",
+            "method": "merged"
+          },
+          {
+            "field": "skills.Kubernetes",
+            "source": "resume:rohit_verma.docx",
+            "method": "merged"
+          },
+          {
+            "field": "skills.Natural Language Processing",
+            "source": "resume:rohit_verma.docx",
+            "method": "merged"
+          },
+          {
+            "field": "skills.PyTorch",
+            "source": "resume:rohit_verma.docx",
+            "method": "merged"
+          },
+          {
+            "field": "skills.Python",
+            "source": "resume:rohit_verma.docx",
+            "method": "merged"
+          }
+        ]
+      },
+      "validation_errors": []
+    },
+    {
+      "ok": true,
+      "profile": {
+        "candidate_id": "845c48cf-e467-43d4-9b3f-7adbb2011868",
+        "full_name": null,
+        "emails": null,
+        "phones": null,
+        "location": {
+          "city": null,
+          "region": null,
+          "country": null
+        },
+        "links": {
+          "linkedin": null,
+          "github": null,
+          "portfolio": null,
+          "other": []
+        },
+        "headline": "Unknown Startup",
+        "years_experience": null,
+        "skills": null,
+        "experience": [
+          {
+            "company": null,
+            "title": "Unknown Startup",
+            "start": null,
+            "end": "present",
+            "summary": null
+          }
+        ],
+        "education": null,
+        "overall_confidence": 0.6,
+        "provenance": [
+          {
+            "field": "headline",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          }
+        ]
+      },
+      "validation_errors": []
+    },
+    {
+      "ok": true,
+      "profile": {
+        "candidate_id": "244301f4-8ee6-4664-a941-2fc3f1db3186",
+        "full_name": "Priya Iyer",
+        "emails": [
+          "priya.iyer@yahoo.com"
+        ],
+        "phones": null,
+        "location": {
+          "city": null,
+          "region": null,
+          "country": null
+        },
+        "links": {
+          "linkedin": null,
+          "github": null,
+          "portfolio": null,
+          "other": []
+        },
+        "headline": "Product Analyst",
+        "years_experience": null,
+        "skills": null,
+        "experience": [
+          {
+            "company": "Northwind Health",
+            "title": "Product Analyst",
+            "start": null,
+            "end": "present",
+            "summary": null
+          }
+        ],
+        "education": null,
+        "overall_confidence": 0.833,
+        "provenance": [
+          {
+            "field": "full_name",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "headline",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          },
+          {
+            "field": "emails",
+            "source": "recruiter_csv",
+            "method": "direct_column"
+          }
+        ]
+      },
+      "validation_errors": []
+    }
+  ],
+  "warnings": [
+    "[recruiter_csv] row 5: no name or email — will create a low-confidence singleton",
+    "[resume:corrupted_resume.pdf] could not read corrupted_resume.pdf: No /Root object! - Is this really a PDF?"
+  ]
+}

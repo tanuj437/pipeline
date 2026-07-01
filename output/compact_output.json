@@ -1,0 +1,73 @@
+{
+  "candidate_count": 4,
+  "results": [
+    {
+      "ok": true,
+      "profile": {
+        "full_name": "Ananya Sharma",
+        "primary_email": "ananya.sharma@gmail.com",
+        "phone": "+919876543210",
+        "headline": "Senior Data Analyst",
+        "skills": [
+          "AWS",
+          "Machine Learning",
+          "NumPy",
+          "Pandas",
+          "Python",
+          "SQL",
+          "Tableau",
+          "TensorFlow"
+        ],
+        "linkedin": "https://linkedin.com/in/ananyasharma-ds",
+        "overall_confidence": 0.614
+      },
+      "validation_errors": []
+    },
+    {
+      "ok": true,
+      "profile": {
+        "full_name": "Rohit Verma",
+        "primary_email": "rohit.verma@outlook.com",
+        "phone": "+14155550192",
+        "headline": "ML Engineer",
+        "skills": [
+          "Deep Learning",
+          "Docker",
+          "FastAPI",
+          "Git",
+          "Kubernetes",
+          "Natural Language Processing",
+          "PyTorch",
+          "Python"
+        ],
+        "linkedin": "https://linkedin.com/in/rohitverma-ml",
+        "overall_confidence": 0.587
+      },
+      "validation_errors": []
+    },
+    {
+      "ok": false,
+      "profile": {
+        "headline": "Unknown Startup",
+        "overall_confidence": 0.6
+      },
+      "validation_errors": [
+        "required field 'full_name' missing from output",
+        "required field 'primary_email' missing from output"
+      ]
+    },
+    {
+      "ok": true,
+      "profile": {
+        "full_name": "Priya Iyer",
+        "primary_email": "priya.iyer@yahoo.com",
+        "headline": "Product Analyst",
+        "overall_confidence": 0.833
+      },
+      "validation_errors": []
+    }
+  ],
+  "warnings": [
+    "[recruiter_csv] row 5: no name or email — will create a low-confidence singleton"
+  ]
+}
